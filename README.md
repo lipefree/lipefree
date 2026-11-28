@@ -6,10 +6,11 @@ My main interest is research in machine learning, but here I’m just trying to 
 
 ### [mlx](https://github.com/ml-explore/mlx)
 
+Extended MLX’s numerical API with a new operation across the CPU, Metal, and CUDA backends.
 Improved Python type definitions to match runtime behavior, fixing type-checking errors for valid API calls.
 
 - Added `signbit` operation for `cpu`, `metal` and `cuda` for all supported `dtype` and with vectorization. [#4959](https://github.com/ml-explore/mlx/pull/4959)
-- Fix operations signature in 30+ operations. [#4978](https://github.com/ml-explore/mlx/pull/4978)
+- Corrected scalar-input type annotations for 33 operations. [#4978](https://github.com/ml-explore/mlx/pull/4978)
 - Corrected the optional `step` argument in `arange`. [#4855](https://github.com/ml-explore/mlx/pull/4855)
 - Fixed optional metadata typing and documentation for `save_gguf`. [#4942](https://github.com/ml-explore/mlx/pull/4942)
 - Aligned positional and keyword argument signatures for `astype`, `roll`, `count_nonzero`, and `vecdot`. [#4944](https://github.com/ml-explore/mlx/pull/4944)
